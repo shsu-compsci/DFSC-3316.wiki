@@ -1,0 +1,3 @@
+1. Download and install [VMware Workstation](https://e5.onthehub.com/WebStore/OfferingsOfMajorVersionList.aspx?pmv=234bb355-b8f9-ea11-812f-000d3af41938&cmi_mnuMain=16a020b5-ed3c-df11-b4ab-0030487d8897&cmi_mnuMain_child=aafc5891-884f-e511-940f-b8ca3a5db7a1&cmi_mnuMain_child_child=6130e417-ad1a-e511-940d-b8ca3a5db7a1&ws=5c98cef5-7ca8-de11-886d-0030487d8897&vsro=8)
+2. Download [Fedora Core 4](https://archives.fedoraproject.org/pub/archive/fedora/linux/core/4/i386/iso/FC4-i386-DVD.iso) and install as a VM
+3. Download and install [Shed (Hex editor)](https://sourceforge.net/projects/shed/files/shed/)
